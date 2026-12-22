@@ -3,7 +3,12 @@
 Minimal ESP32-C6 firmware for a NAG puck: BLE Wi-Fi provisioning (matches `nag-app`), HX711 load-cell reading, lifted /
 set-down detection, and event upload to `nag-backend` with the per-device token. USB powered; no battery or sleep logic yet.
 
-> **License: to be decided by the owner.** No license has been chosen yet.
+## License
+
+- **Code** (source, firmware, scripts, config) is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+- **Documentation and design files** (READMEs, ARCHITECTURE.md, SUMMARY.md, DECISIONS.md, diagrams, hardware/3D-printable designs) are licensed under [CC BY-NC-SA 4.0](LICENSE-docs).
+
+You may use, study, remix and share this for non-commercial purposes. Commercial use is not permitted: you may not sell it or build a commercial product from it. To ask about anything else, contact the repository owner.
 
 > ## ⚠ Untested on hardware
 > This environment has no ESP32 toolchain and no board. **The firmware has never been compiled for the ESP32-C6 and never run on a
